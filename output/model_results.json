@@ -1,0 +1,290 @@
+[
+  {
+    "visit_id": "V001",
+    "attempts": 1,
+    "result": {
+      "topic": "Rapid CRP Test Inquiry",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "Provide a short comparison sheet versus sending blood to the lab.",
+      "complaint_flag": false,
+      "summary": "The physician inquired about the rapid CRP test's result time and requested a comparison sheet."
+    }
+  },
+  {
+    "visit_id": "V002",
+    "attempts": 1,
+    "result": {
+      "topic": "Nurse team feedback on cartridge",
+      "sentiment": "positive",
+      "objection": "Wants a quick reference card for the reading steps",
+      "next_step": "I will send a laminated card next week.",
+      "complaint_flag": false,
+      "summary": "Nurse team likes the new cartridge and requests a quick reference card."
+    }
+  },
+  {
+    "visit_id": "V003",
+    "attempts": 1,
+    "result": {
+      "topic": "Pricing Inquiry",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "Follow up with a volume offer in December.",
+      "complaint_flag": false,
+      "summary": "Lab manager inquired about pricing for 500 tests monthly and mentioned a fixed budget until January."
+    }
+  },
+  {
+    "visit_id": "V004",
+    "attempts": 1,
+    "result": {
+      "topic": "Device Error During Demo",
+      "sentiment": "negative",
+      "objection": "Does not trust the device now",
+      "next_step": "Wants someone from service to look at the device",
+      "complaint_flag": true,
+      "summary": "The nurse was frustrated due to error codes on three cartridges during the demo."
+    }
+  },
+  {
+    "visit_id": "V005",
+    "attempts": 1,
+    "result": {
+      "topic": "Use of test for antibiotic decision in children",
+      "sentiment": "positive",
+      "objection": null,
+      "next_step": "Sent the summary sheet with evidence on children.",
+      "complaint_flag": false,
+      "summary": "Physician is interested in using the test for antibiotic decisions in children and requested evidence."
+    }
+  },
+  {
+    "visit_id": "V006",
+    "attempts": 1,
+    "result": {
+      "topic": "Pharmacy Test Offering Inquiry",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "I will check what is allowed and come back.",
+      "complaint_flag": false,
+      "summary": "Pharmacist inquired about offering a test in the pharmacy and is unsure about the rules."
+    }
+  },
+  {
+    "visit_id": "V007",
+    "attempts": 1,
+    "result": {
+      "topic": "Order Increase Request",
+      "sentiment": "positive",
+      "objection": null,
+      "next_step": "Provide a delivery date before the holidays.",
+      "complaint_flag": false,
+      "summary": "Lab manager is pleased with the last delivery and wants to double the order."
+    }
+  },
+  {
+    "visit_id": "V008",
+    "attempts": 1,
+    "result": {
+      "topic": "Follow-up visit scheduling",
+      "sentiment": "neutral",
+      "objection": "No time this month",
+      "next_step": "Come back in January",
+      "complaint_flag": false,
+      "summary": "Physician has no time this month and requested a follow-up in January."
+    }
+  },
+  {
+    "visit_id": "V009",
+    "attempts": 1,
+    "result": {
+      "topic": "Damaged cartridges",
+      "sentiment": "negative",
+      "objection": "Damaged outer package and broken seal",
+      "next_step": "Replace the damaged cartridges before Friday.",
+      "complaint_flag": true,
+      "summary": "Nurse reported damaged cartridges and requires replacements."
+    }
+  },
+  {
+    "visit_id": "V010",
+    "attempts": 1,
+    "result": {
+      "topic": "Rapid Test Efficacy",
+      "sentiment": "neutral",
+      "objection": "Not convinced that a rapid test changes prescribing decisions.",
+      "next_step": "Offered to share a case example.",
+      "complaint_flag": false,
+      "summary": "Physician prefers relying on symptoms over rapid tests for prescribing decisions."
+    }
+  },
+  {
+    "visit_id": "V011",
+    "attempts": 1,
+    "result": {
+      "topic": "Training session feedback",
+      "sentiment": "positive",
+      "objection": null,
+      "next_step": "Second training session booked for the night shift on the 20th.",
+      "complaint_flag": false,
+      "summary": "Training session for nurses was successful, and a second session was requested."
+    }
+  },
+  {
+    "visit_id": "V012",
+    "attempts": 1,
+    "result": {
+      "topic": "Comparison with competitor",
+      "sentiment": "neutral",
+      "objection": "Competitor has a cheaper device",
+      "next_step": "Provide a written offer for the lab manager to present to her director.",
+      "complaint_flag": false,
+      "summary": "Lab manager compared our device to a cheaper competitor and requested a written offer."
+    }
+  },
+  {
+    "visit_id": "V013",
+    "attempts": 1,
+    "result": {
+      "topic": "Analyzer Results Inconsistency",
+      "sentiment": "negative",
+      "objection": "Inconsistent results from the analyzer",
+      "next_step": "Physician wants to know if the device needs a calibration check.",
+      "complaint_flag": true,
+      "summary": "Physician reported inconsistent analyzer results and inquired about calibration."
+    }
+  },
+  {
+    "visit_id": "V014",
+    "attempts": 1,
+    "result": {
+      "topic": "Pilot Testing Proposal",
+      "sentiment": "neutral",
+      "objection": "worried about extra workload for her team",
+      "next_step": "Suggested a two week pilot with a small number of tests.",
+      "complaint_flag": false,
+      "summary": "Pharmacist is curious but concerned about workload; proposed a pilot."
+    }
+  },
+  {
+    "visit_id": "V015",
+    "attempts": 1,
+    "result": {
+      "topic": "Storage of cartridges",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "Will email the leaflet.",
+      "complaint_flag": false,
+      "summary": "Nurse inquired about cartridge storage due to lack of fridge; advised room temperature is acceptable."
+    }
+  },
+  {
+    "visit_id": "V016",
+    "attempts": 1,
+    "result": {
+      "topic": "Presentation of test at team meeting",
+      "sentiment": "positive",
+      "objection": null,
+      "next_step": "Agreed to send a short deck before the 18th.",
+      "complaint_flag": false,
+      "summary": "Physician wants to present the test and requested slides."
+    }
+  },
+  {
+    "visit_id": "V017",
+    "attempts": 1,
+    "result": {
+      "topic": "Reagent bottle issue",
+      "sentiment": "negative",
+      "objection": "Reagent bottle was leaking",
+      "next_step": "Provide a credit note and a replacement for the leaking reagent bottle.",
+      "complaint_flag": true,
+      "summary": "The lab manager reported a leaking reagent bottle and requested a credit note and replacement."
+    }
+  },
+  {
+    "visit_id": "V018",
+    "attempts": 1,
+    "result": {
+      "topic": "Device compatibility inquiry",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "Will ask our technical team about device compatibility with the new patient system.",
+      "complaint_flag": false,
+      "summary": "Nurse inquired about device compatibility with a new patient system."
+    }
+  },
+  {
+    "visit_id": "V019",
+    "attempts": 1,
+    "result": {
+      "topic": "Value for older patients with breathing problems",
+      "sentiment": "positive",
+      "objection": "Asked about the cost covered by insurance",
+      "next_step": "No next step mentioned",
+      "complaint_flag": false,
+      "summary": "Physician sees value for older patients and inquired about insurance coverage."
+    }
+  },
+  {
+    "visit_id": "V020",
+    "attempts": 1,
+    "result": {
+      "topic": "Quotation request for additional devices",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "Decision expected after the budget meeting at the end of the month.",
+      "complaint_flag": false,
+      "summary": "Lab manager requested a quotation for three devices for a second site."
+    }
+  },
+  {
+    "visit_id": "V021",
+    "attempts": 1,
+    "result": {
+      "topic": "Analyzer performance issues",
+      "sentiment": "negative",
+      "objection": "The analyzer screen froze twice and caused delays.",
+      "next_step": "Discuss potential software updates to resolve the freezing issue.",
+      "complaint_flag": true,
+      "summary": "The analyzer screen froze twice, causing delays for the nurse."
+    }
+  },
+  {
+    "visit_id": "V022",
+    "attempts": 1,
+    "result": {
+      "topic": "Guided Testing Study Results",
+      "sentiment": "neutral",
+      "objection": null,
+      "next_step": "Sent the one page evidence summary.",
+      "complaint_flag": false,
+      "summary": "Physician inquired about study results on guided testing for adults and received an evidence summary."
+    }
+  },
+  {
+    "visit_id": "V023",
+    "attempts": 1,
+    "result": {
+      "topic": "Interest in quick infection tests",
+      "sentiment": "positive",
+      "objection": "Needs a clear process and short training before starting",
+      "next_step": "Provide a clear process and training materials for the quick test",
+      "complaint_flag": false,
+      "summary": "Pharmacist is interested in quick infection tests but requires training and a clear process."
+    }
+  },
+  {
+    "visit_id": "V024",
+    "attempts": 1,
+    "result": {
+      "topic": "Trial with Patients",
+      "sentiment": "positive",
+      "objection": null,
+      "next_step": "I will visit on Monday to see how it went.",
+      "complaint_flag": false,
+      "summary": "Physician confirmed starting a trial with ten patients next week."
+    }
+  }
+]
