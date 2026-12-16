@@ -1,0 +1,8 @@
+{
+  "outcome": "rejected",
+  "stage": "input",
+  "csv_line": 26,
+  "reason": "missing field: note_text",
+  "visit_id": "V025_line26",
+  "time": "2026-12-16 10:01:27"
+}

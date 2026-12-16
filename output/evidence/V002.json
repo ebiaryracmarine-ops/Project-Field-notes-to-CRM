@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V002",
+    "visit_date": "2026-11-02",
+    "rep_id": 102,
+    "hcp_role": "nurse",
+    "note_text": "Nurse team likes the new cartridge but wants a quick reference card for the reading steps. I will send a laminated card next week."
+  },
+  "model_answer": {
+    "topic": "Nurse team feedback on cartridge",
+    "sentiment": "positive",
+    "objection": "Wants a quick reference card for the reading steps",
+    "next_step": "I will send a laminated card next week.",
+    "complaint_flag": false,
+    "summary": "Nurse team likes the new cartridge but requests a quick reference card."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-02T09:00:00Z",
+      "hs_note_body": "Visit V002 | 2026-11-02 | nurse | rep 102\nTopic: Nurse team feedback on cartridge\nSentiment: positive\nObjection: Wants a quick reference card for the reading steps\nNext step: I will send a laminated card next week.\nSummary: Nurse team likes the new cartridge but requests a quick reference card.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561751128251",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V002",
+  "time": "2026-12-16 10:01:31"
+}

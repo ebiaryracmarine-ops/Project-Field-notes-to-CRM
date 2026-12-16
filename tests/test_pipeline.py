@@ -6,6 +6,7 @@ import io
 import json
 import os
 import sys
+import tempfile
 import unittest
 import urllib.error
 from unittest import mock
@@ -15,11 +16,14 @@ sys.path.insert(0, PROJECT_DIR)
 
 import hubspot_client  # noqa: E402
 import main  # noqa: E402
+import records  # noqa: E402
 from contracts import ContractError, check_input_row  # noqa: E402
 from hubspot_client import build_payload, find_note, send_note  # noqa: E402
 from input_loader import load_rows  # noqa: E402
 from llm_step import LLMError, analyse_note, build_messages  # noqa: E402
 
+# Keep test runs away from the real output folder.
+records.OUTPUT_DIR = tempfile.mkdtemp()
 
 def read_json(name):
     with open(os.path.join(PROJECT_DIR, "examples", name), encoding="utf-8") as f:

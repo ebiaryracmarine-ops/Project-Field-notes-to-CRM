@@ -1,0 +1,8 @@
+{
+  "outcome": "rejected",
+  "stage": "input",
+  "csv_line": 30,
+  "reason": "note_text must be between 20 and 1500 characters",
+  "visit_id": "V029_line30",
+  "time": "2026-12-16 10:01:27"
+}

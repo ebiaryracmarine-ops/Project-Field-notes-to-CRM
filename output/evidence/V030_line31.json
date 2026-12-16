@@ -1,0 +1,8 @@
+{
+  "outcome": "rejected",
+  "stage": "input",
+  "csv_line": 31,
+  "reason": "hcp_role must be one of: physician, nurse, lab manager, pharmacist",
+  "visit_id": "V030_line31",
+  "time": "2026-12-16 10:01:27"
+}
