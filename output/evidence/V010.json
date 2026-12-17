@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V010",
+    "visit_date": "2026-11-06",
+    "rep_id": 104,
+    "hcp_role": "physician",
+    "note_text": "Physician is not convinced that a rapid test changes his decision to prescribe. Prefers to rely on symptoms. Offered to share a case example."
+  },
+  "model_answer": {
+    "topic": "Rapid test effectiveness",
+    "sentiment": "neutral",
+    "objection": "Not convinced that a rapid test changes prescribing decisions",
+    "next_step": "Offered to share a case example",
+    "complaint_flag": false,
+    "summary": "Physician prefers to rely on symptoms over rapid tests for prescribing decisions."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-06T09:00:00Z",
+      "hs_note_body": "Visit V010 | 2026-11-06 | physician | rep 104\nTopic: Rapid test effectiveness\nSentiment: neutral\nObjection: Not convinced that a rapid test changes prescribing decisions\nNext step: Offered to share a case example\nSummary: Physician prefers to rely on symptoms over rapid tests for prescribing decisions.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561946049723",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V010",
+  "time": "2026-12-17 11:12:35"
+}

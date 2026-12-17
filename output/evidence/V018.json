@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V018",
+    "visit_date": "2026-11-12",
+    "rep_id": 103,
+    "hcp_role": "nurse",
+    "note_text": "Nurse said the practice is switching its patient system next quarter and wants to know if the device can connect to it. I do not know yet. Will ask our technical team."
+  },
+  "model_answer": {
+    "topic": "Device compatibility inquiry",
+    "sentiment": "neutral",
+    "objection": null,
+    "next_step": "Will ask our technical team about device compatibility with the new patient system.",
+    "complaint_flag": false,
+    "summary": "Nurse inquired about device compatibility with a new patient system being implemented."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-12T09:00:00Z",
+      "hs_note_body": "Visit V018 | 2026-11-12 | nurse | rep 103\nTopic: Device compatibility inquiry\nSentiment: neutral\nObjection: none\nNext step: Will ask our technical team about device compatibility with the new patient system.\nSummary: Nurse inquired about device compatibility with a new patient system being implemented.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562055842004",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V018",
+  "time": "2026-12-17 11:12:53"
+}

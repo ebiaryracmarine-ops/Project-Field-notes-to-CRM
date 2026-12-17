@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V004",
+    "visit_date": "2026-11-03",
+    "rep_id": 103,
+    "hcp_role": "nurse",
+    "note_text": "Three cartridges showed an error code on the screen during the demo and the nurse was frustrated. She does not trust the device now and wants someone from service to look at it."
+  },
+  "model_answer": {
+    "topic": "Device Error During Demo",
+    "sentiment": "negative",
+    "objection": "Frustration with error codes and lack of trust in the device",
+    "next_step": "Request for service to look at the device",
+    "complaint_flag": true,
+    "summary": "The nurse experienced error codes during the demo, leading to frustration and distrust in the device."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-03T09:00:00Z",
+      "hs_note_body": "Visit V004 | 2026-11-03 | nurse | rep 103\nTopic: Device Error During Demo\nSentiment: negative\nObjection: Frustration with error codes and lack of trust in the device\nNext step: Request for service to look at the device\nSummary: The nurse experienced error codes during the demo, leading to frustration and distrust in the device.\nComplaint flag: YES - needs human review"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561955751154",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V004",
+  "time": "2026-12-17 11:12:22"
+}

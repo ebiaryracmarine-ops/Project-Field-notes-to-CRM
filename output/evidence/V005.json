@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V005",
+    "visit_date": "2026-11-04",
+    "rep_id": 104,
+    "hcp_role": "physician",
+    "note_text": "Physician is interested in using the test to decide on antibiotics for children with cough. Asked for evidence on children. Sent the summary sheet."
+  },
+  "model_answer": {
+    "topic": "Use of test for antibiotic decisions",
+    "sentiment": "positive",
+    "objection": null,
+    "next_step": "Sent the summary sheet with evidence on children.",
+    "complaint_flag": false,
+    "summary": "Physician is interested in using the test for antibiotic decisions in children and requested evidence."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-04T09:00:00Z",
+      "hs_note_body": "Visit V005 | 2026-11-04 | physician | rep 104\nTopic: Use of test for antibiotic decisions\nSentiment: positive\nObjection: none\nNext step: Sent the summary sheet with evidence on children.\nSummary: Physician is interested in using the test for antibiotic decisions in children and requested evidence.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561987786982",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V005",
+  "time": "2026-12-17 11:12:24"
+}

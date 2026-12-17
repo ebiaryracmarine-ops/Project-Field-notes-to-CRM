@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V017",
+    "visit_date": "2026-11-12",
+    "rep_id": 102,
+    "hcp_role": "lab manager",
+    "note_text": "One reagent bottle was leaking when opened and stained the shelf. Lab manager photographed it and wants a credit note and a replacement."
+  },
+  "model_answer": {
+    "topic": "Reagent bottle issue",
+    "sentiment": "negative",
+    "objection": "Leaking reagent bottle",
+    "next_step": "Provide a credit note and a replacement for the leaking reagent bottle.",
+    "complaint_flag": true,
+    "summary": "The lab manager reported a leaking reagent bottle and requested a credit note and replacement."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-12T09:00:00Z",
+      "hs_note_body": "Visit V017 | 2026-11-12 | lab manager | rep 102\nTopic: Reagent bottle issue\nSentiment: negative\nObjection: Leaking reagent bottle\nNext step: Provide a credit note and a replacement for the leaking reagent bottle.\nSummary: The lab manager reported a leaking reagent bottle and requested a credit note and replacement.\nComplaint flag: YES - needs human review"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562014178506",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V017",
+  "time": "2026-12-17 11:12:50"
+}

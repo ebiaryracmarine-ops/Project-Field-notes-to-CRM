@@ -6,6 +6,12 @@
     "reason": "duplicate visit_id"
   },
   {
+    "visit_id": "V002",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
     "visit_id": "V025",
     "stage": "input",
     "status": "rejected",

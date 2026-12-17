@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V008",
+    "visit_date": "2026-11-05",
+    "rep_id": 103,
+    "hcp_role": "physician",
+    "note_text": "Short visit. Physician said she has no time this month and asked me to come back in January."
+  },
+  "model_answer": {
+    "topic": "Follow-up visit scheduling",
+    "sentiment": "neutral",
+    "objection": "No time this month",
+    "next_step": "Come back in January",
+    "complaint_flag": false,
+    "summary": "Physician has no time this month and requested a follow-up in January."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-05T09:00:00Z",
+      "hs_note_body": "Visit V008 | 2026-11-05 | physician | rep 103\nTopic: Follow-up visit scheduling\nSentiment: neutral\nObjection: No time this month\nNext step: Come back in January\nSummary: Physician has no time this month and requested a follow-up in January.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561984258254",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V008",
+  "time": "2026-12-17 11:12:30"
+}

@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V011",
+    "visit_date": "2026-11-09",
+    "rep_id": 105,
+    "hcp_role": "nurse",
+    "note_text": "Training session for four nurses went well. They asked for a second session for the night shift. Booked for the 20th."
+  },
+  "model_answer": {
+    "topic": "Training session feedback",
+    "sentiment": "positive",
+    "objection": null,
+    "next_step": "Second training session booked for the night shift on the 20th.",
+    "complaint_flag": false,
+    "summary": "Training session for nurses was successful, and a second session has been scheduled."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-09T09:00:00Z",
+      "hs_note_body": "Visit V011 | 2026-11-09 | nurse | rep 105\nTopic: Training session feedback\nSentiment: positive\nObjection: none\nNext step: Second training session booked for the night shift on the 20th.\nSummary: Training session for nurses was successful, and a second session has been scheduled.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561959266507",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V011",
+  "time": "2026-12-17 11:12:37"
+}

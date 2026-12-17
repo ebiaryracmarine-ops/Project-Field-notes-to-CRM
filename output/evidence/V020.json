@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V020",
+    "visit_date": "2026-11-13",
+    "rep_id": 104,
+    "hcp_role": "lab manager",
+    "note_text": "Lab manager asked for a quotation for three more devices for a second site. Decision expected after the budget meeting at the end of the month."
+  },
+  "model_answer": {
+    "topic": "Quotation request for additional devices",
+    "sentiment": "neutral",
+    "objection": null,
+    "next_step": "Decision expected after the budget meeting at the end of the month.",
+    "complaint_flag": false,
+    "summary": "Lab manager requested a quotation for three devices for a second site."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-13T09:00:00Z",
+      "hs_note_body": "Visit V020 | 2026-11-13 | lab manager | rep 104\nTopic: Quotation request for additional devices\nSentiment: neutral\nObjection: none\nNext step: Decision expected after the budget meeting at the end of the month.\nSummary: Lab manager requested a quotation for three devices for a second site.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562066616556",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V020",
+  "time": "2026-12-17 11:12:58"
+}

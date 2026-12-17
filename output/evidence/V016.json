@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V016",
+    "visit_date": "2026-11-11",
+    "rep_id": 105,
+    "hcp_role": "physician",
+    "note_text": "Physician wants to present the test at the next team meeting and asked for slides. Agreed to send a short deck before the 18th."
+  },
+  "model_answer": {
+    "topic": "Presentation of test at team meeting",
+    "sentiment": "positive",
+    "objection": null,
+    "next_step": "Agreed to send a short deck before the 18th.",
+    "complaint_flag": false,
+    "summary": "Physician wants to present the test at the next team meeting and requested slides."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-11T09:00:00Z",
+      "hs_note_body": "Visit V016 | 2026-11-11 | physician | rep 105\nTopic: Presentation of test at team meeting\nSentiment: positive\nObjection: none\nNext step: Agreed to send a short deck before the 18th.\nSummary: Physician wants to present the test at the next team meeting and requested slides.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561942450365",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V016",
+  "time": "2026-12-17 11:12:48"
+}

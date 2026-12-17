@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V012",
+    "visit_date": "2026-11-09",
+    "rep_id": 102,
+    "hcp_role": "lab manager",
+    "note_text": "Lab manager compared us to a competitor with a cheaper device. Our advantage is the reading time. She wants a written offer to take to her director."
+  },
+  "model_answer": {
+    "topic": "Comparison with competitor",
+    "sentiment": "neutral",
+    "objection": "Competitor has a cheaper device",
+    "next_step": "Provide a written offer for the lab manager to present to her director.",
+    "complaint_flag": false,
+    "summary": "Lab manager compared our device to a cheaper competitor and requested a written offer."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-09T09:00:00Z",
+      "hs_note_body": "Visit V012 | 2026-11-09 | lab manager | rep 102\nTopic: Comparison with competitor\nSentiment: neutral\nObjection: Competitor has a cheaper device\nNext step: Provide a written offer for the lab manager to present to her director.\nSummary: Lab manager compared our device to a cheaper competitor and requested a written offer.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562023001330",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V012",
+  "time": "2026-12-17 11:12:39"
+}

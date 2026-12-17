@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V003",
+    "visit_date": "2026-11-03",
+    "rep_id": 101,
+    "hcp_role": "lab manager",
+    "note_text": "Lab manager asked about price per test for 500 tests a month. Said the budget is fixed until January. Follow up with a volume offer in December."
+  },
+  "model_answer": {
+    "topic": "Pricing Inquiry",
+    "sentiment": "neutral",
+    "objection": null,
+    "next_step": "Follow up with a volume offer in December.",
+    "complaint_flag": false,
+    "summary": "Lab manager inquired about pricing for 500 tests monthly and mentioned a fixed budget until January."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-03T09:00:00Z",
+      "hs_note_body": "Visit V003 | 2026-11-03 | lab manager | rep 101\nTopic: Pricing Inquiry\nSentiment: neutral\nObjection: none\nNext step: Follow up with a volume offer in December.\nSummary: Lab manager inquired about pricing for 500 tests monthly and mentioned a fixed budget until January.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561998725346",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V003",
+  "time": "2026-12-17 11:12:19"
+}

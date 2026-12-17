@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V006",
+    "visit_date": "2026-11-04",
+    "rep_id": 102,
+    "hcp_role": "pharmacist",
+    "note_text": "Pharmacist asked if the test can be offered in the pharmacy. Unsure about the rules. I will check what is allowed and come back."
+  },
+  "model_answer": {
+    "topic": "Pharmacy Test Offering Inquiry",
+    "sentiment": "neutral",
+    "objection": null,
+    "next_step": "I will check what is allowed and come back.",
+    "complaint_flag": false,
+    "summary": "Pharmacist inquired about offering a test in the pharmacy and is unsure about the rules."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-04T09:00:00Z",
+      "hs_note_body": "Visit V006 | 2026-11-04 | pharmacist | rep 102\nTopic: Pharmacy Test Offering Inquiry\nSentiment: neutral\nObjection: none\nNext step: I will check what is allowed and come back.\nSummary: Pharmacist inquired about offering a test in the pharmacy and is unsure about the rules.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562022999257",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V006",
+  "time": "2026-12-17 11:12:26"
+}

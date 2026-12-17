@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V014",
+    "visit_date": "2026-11-10",
+    "rep_id": 101,
+    "hcp_role": "pharmacist",
+    "note_text": "Pharmacist is curious but worried about extra workload for her team. Suggested a two week pilot with a small number of tests."
+  },
+  "model_answer": {
+    "topic": "Pilot Testing Proposal",
+    "sentiment": "neutral",
+    "objection": "worried about extra workload for her team",
+    "next_step": "Suggested a two week pilot with a small number of tests.",
+    "complaint_flag": false,
+    "summary": "Pharmacist is curious but concerned about workload; proposed a pilot with limited tests."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-10T09:00:00Z",
+      "hs_note_body": "Visit V014 | 2026-11-10 | pharmacist | rep 101\nTopic: Pilot Testing Proposal\nSentiment: neutral\nObjection: worried about extra workload for her team\nNext step: Suggested a two week pilot with a small number of tests.\nSummary: Pharmacist is curious but concerned about workload; proposed a pilot with limited tests.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562059622631",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V014",
+  "time": "2026-12-17 11:12:44"
+}

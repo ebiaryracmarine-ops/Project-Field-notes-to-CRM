@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V013",
+    "visit_date": "2026-11-10",
+    "rep_id": 103,
+    "hcp_role": "physician",
+    "note_text": "Physician said two results from the analyzer this week looked inconsistent with how the patients looked. He wants to know if the device needs a calibration check."
+  },
+  "model_answer": {
+    "topic": "Analyzer results inconsistency",
+    "sentiment": "negative",
+    "objection": "Results looked inconsistent with patient conditions",
+    "next_step": "Physician wants to know if the device needs a calibration check",
+    "complaint_flag": true,
+    "summary": "Physician reported inconsistent analyzer results and inquired about calibration."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-10T09:00:00Z",
+      "hs_note_body": "Visit V013 | 2026-11-10 | physician | rep 103\nTopic: Analyzer results inconsistency\nSentiment: negative\nObjection: Results looked inconsistent with patient conditions\nNext step: Physician wants to know if the device needs a calibration check\nSummary: Physician reported inconsistent analyzer results and inquired about calibration.\nComplaint flag: YES - needs human review"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562008716513",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V013",
+  "time": "2026-12-17 11:12:41"
+}

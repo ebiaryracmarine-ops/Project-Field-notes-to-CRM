@@ -13,7 +13,6 @@ from input_loader import PROCESSED_PATH, load_processed_ids, load_rows
 from llm_step import LLMError, analyse_note
 from records import log, save_evidence, save_failed
 
-# How many notes to send to HubSpot in this run. Use None to send all valid rows.
 LIMIT = 1
 
 

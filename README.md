@@ -1,93 +1,91 @@
-# Visit Notes to HubSpot
+# Visit notes to HubSpot, with one checked AI step
 
-Turns free text sales visit notes into structured notes in HubSpot, and flags any note that mentions a product problem so a person can review it.
+This project turns free text sales visit notes into structured HubSpot notes and flags product complaints for a person to review. It is a course project (Ironhack, Project 1: System Contracts and AI Integration). All data is made up.
 
-## The problem
+## Use case
 
-Sales representatives in diagnostics write short free text notes after visiting doctors, nurses, laboratory managers and pharmacists. Free text is hard to search and count, and a complaint about a product can get lost in it. This project shows how such notes can be moved safely into a sales system, with a language model doing only the part that needs understanding language.
+Sales representatives in diagnostics write short notes after visits to physicians, nurses, lab managers and pharmacists. A product complaint can sit inside a long note and get read late or never. The system reads each note, describes it in six fixed fields, and writes a note into HubSpot with a clear complaint flag. A person reviews every flagged note.
 
-## How it works
+## Quick start
 
-```
-CSV file of visit notes
-   -> check each row            (bad rows are rejected, duplicates are skipped)
-   -> language model            (gets only the role and the note text)
-   -> check the model's answer  (one retry if it is wrong)
-   -> HubSpot note              (the visit id is on the first line)
-```
+1. Install Python 3. There are no packages to install.
+2. Copy `.env.example` to `.env` and fill in `OPENAI_API_KEY` and `HUBSPOT_TOKEN` (a private app token from a free, throwaway HubSpot account). Never commit `.env`.
+3. Check the input file: `python input_loader.py`. On a fresh clone you should see 24 valid rows and 6 problems.
+4. Run the tests: `python tests/test_pipeline.py`. They use fake replies and send nothing anywhere. The output ends with `OK`.
+5. Run the pipeline: `python main.py`. By default it sends one note. Set `LIMIT = None` in `main.py` to send all valid notes.
+6. Look at the results in `output/`: `run_log.txt`, `failed.json` and `evidence/`.
 
-1. The program reads a CSV file of made-up visit notes.
-2. Every row is checked. A row with a missing field, a wrong value or a visit id that was already used is rejected or skipped and never goes further.
-3. Only the role and the note text are sent to the language model. It returns six fields: topic, sentiment, objection, next step, a complaint flag and a short summary.
-4. The answer is checked against a written contract. A wrong answer gets one retry that names the problem. After a second failure the row is marked failed.
-5. The result becomes a note in HubSpot. If the connection fails, the program retries. If a request times out, it first looks in HubSpot for the visit id, so a retry cannot create a second note.
+## Workflow
 
-Code handles identifiers, dates, checks and retries, because they must be exact. The model only handles language. The full flow diagram, the three contracts and the failure behaviour are in [contracts.md](contracts.md).
+CSV file, then checks on the row, then one language model step, then checks on its answer, then HubSpot.
 
-## Example
+- The model receives only the representative's role and the note text. It never sees the visit id, the date or the representative number.
+- The model returns one JSON object with six fields.
+- Code checks every answer before anything is sent. A bad answer is retried once with the problem named, and then marked failed.
+- Code builds the HubSpot note, sends it, and saves evidence.
 
-One row of the input file:
+The full flow with the three trust boundaries is in `contracts.md`.
 
-```
-V009, 2026-11-06, rep 101, nurse, "Two boxes of cartridges arrived with a damaged outer package
-and one had a broken seal. Nurse did not use them. She needs a replacement before Friday."
-```
+## The six fields the model returns
 
-The note that appears in HubSpot:
-
-```
-Visit V009 | 2026-11-06 | nurse | rep 101
-Topic: damaged cartridge packaging
-Sentiment: negative
-Objection: none
-Next step: Send replacement cartridges before Friday
-Summary: Two boxes arrived with damaged packaging and one had a broken seal. The nurse did not use them and needs replacements before Friday.
-Complaint flag: YES - needs human review
-```
-
-## Setup
-
-1. Install Python 3.10 or newer. No packages need to be installed (see `requirements.txt`).
-2. Create a free HubSpot account (use a throwaway one, not a company system) and create a service key with scopes for contacts and notes.
-3. Get an OpenAI API key.
-4. Copy `.env.example` to `.env` and fill in `HUBSPOT_TOKEN`, `OPENAI_API_KEY` and, if you like, `OPENAI_MODEL`. Never commit `.env`.
-
-## Run
-
-| Command | What it does |
+| Field | Meaning |
 |---|---|
-| `python3 input_loader.py` | Checks the input file. Expected: 24 valid rows and 6 problems. |
-| `python3 test_model.py` | Tries the prompt on all valid rows. Sends nothing to HubSpot. |
-| `python3 main.py` | The full run. Sends as many notes as `LIMIT` at the top of the file allows. |
-| `python3 tests/test_pipeline.py` | Tests with fake replies. No keys or internet needed. Ends with OK. |
-| `python3 check_real_connections.py` | Manual check against the real HubSpot. Creates a real note each run. |
-| `python3 check_note_search.py` | Manual check that the visit id lookup works on the real HubSpot. |
+| `topic` | A short label, for example "price per test" |
+| `sentiment` | positive, neutral or negative |
+| `objection` | The main concern the person raised, or null |
+| `next_step` | The agreed or suggested next action |
+| `complaint_flag` | True only if the note mentions a problem with a product, its packaging or its delivery |
+| `summary` | 30 words or fewer |
+
+## Contracts
+
+`contracts.md` has three written contracts: the input CSV row, the language model (task, context, allowed values, what it must not invent) and the HubSpot note (with evidence). `agents.md` has the rules for anyone, human or AI, who changes this repository.
+
+## What happens when something goes wrong
+
+| Case | What the system does |
+|---|---|
+| Missing field | Reject the row, log the reason, continue |
+| Invalid type or value | Reject the row, log the reason, continue |
+| Duplicate record | Skip the row, log it |
+| Model reply is not valid JSON | Retry once, then mark the row failed |
+| Model reply misses a field | Retry once with the problem named, then mark the row failed |
+| HubSpot failure | Retry temporary errors twice, then save the note to `output/failed.json` |
+| HubSpot timeout | Look up the visit id first. If the note exists it counts as sent, so a timeout cannot create a second note. |
+
+All of these are covered by the tests with fake replies.
+
+## Evidence of a run
+
+Full run on 17 Dec 2026: 18 new notes were sent to HubSpot, 0 failed, and 8 input rows were rejected or skipped. The complaint flag was true for V004, V009, V013 and V017 and false for the other notes. V001 and V002 were sent in earlier test runs. V021 to V024 were left unsent on purpose for the live demo.
+
+The proof is in `output/`:
+- `run_log.txt`: one line per row.
+- `failed.json`: rows that did not reach HubSpot, with stage and reason.
+- `evidence/`: one file per row, with the source row, the model answer, the request and the HubSpot result. There are no keys or tokens in these files.
+
+## What I learned
+
+- Write the contracts first. They tell you what to check and what to test.
+- Let code do the exact work (identifiers, dates, allowed values, retries) and let the model do only the language work.
+- A timeout does not mean the request failed. Check before you retry, or you may create a duplicate.
+- Checks, logs and evidence make an AI step something a person can trust.
+
+## What is not covered
+
+- The data is made up, and the system was not tested with real notes or real volumes.
+- Only one model and one prompt were used, and only about 24 notes were checked.
+- The model can still misjudge a note, so a person reviews every complaint flag. Possible adverse events would need a stricter, human led process.
+- HubSpot search can lag, so the duplicate check after a timeout can miss a note created seconds earlier.
+- There is no login, user interface, scheduling or reading from a real CRM. The input is a CSV file.
+- No agents, retrieval or MCP, as the brief requires. Possible later steps are a routing agent after the checked step, a weekly summary of patterns, and a research agent before the visit.
+
+## How AI was used
+
+- Inside the product: one language model call per note, which only describes the note in six fields. Code does everything else.
+- To build it: I used Claude as a coding assistant for the code, the tests and these documents. I ran the tests and the pipeline myself and checked the results.
+- The rules for AI assistants in this repository are in `agents.md`.
 
 ## Files
 
-| File | Job |
-|---|---|
-| `contracts.md` | The three contracts, the flow and the failure behaviour |
-| `agents.md` | Instructions for an AI coding assistant working in this repository |
-| `contracts.py` | The checks for the input and for the model's answer |
-| `input_loader.py` | Reads and checks the CSV file |
-| `llm_step.py` | Prompt, model call, check of the answer, one retry |
-| `hubspot_client.py` | Builds the note, sends it, handles failures and timeouts |
-| `main.py` | Runs everything |
-| `data/visit_notes.csv` | 30 made-up notes: 24 valid and 6 broken on purpose |
-| `examples/` | One valid input, one invalid input, one model answer, one HubSpot note |
-| `tests/` | Tests with fake replies |
-
-## Safety
-
-- All data is made up. There are no real people, patients or company documents.
-- Keys live in `.env`, which is not on GitHub.
-
-## What is not covered yet
-
-- Saving evidence for every sent note, a failed-notes file and a run log are planned.
-- After a timeout the program looks up the visit id in HubSpot before retrying. HubSpot's search can lag behind new notes, so a duplicate is unlikely but not impossible.
-- The model step has been tried on 24 short notes, not on large volumes.
-
-## How AI was used
-AI was used in preparing the codes, validating the thought process, and advising on best practice.
+See the repository map in `agents.md`.

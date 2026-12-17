@@ -9,3 +9,32 @@
 2026-12-16 10:01:31  SENT      V002: note id 561751128251, complaint flag False
 2026-12-16 10:01:31  Done. Sent 1, failed 0, rejected or skipped at input 7.
 2026-12-16 10:01:31  === Run finished ===
+2026-12-17 11:11:58  === Run started ===
+2026-12-17 11:12:02  SKIPPED   V001: duplicate visit_id
+2026-12-17 11:12:03  SKIPPED   V002: duplicate visit_id
+2026-12-17 11:12:03  REJECTED  V025: missing field: note_text
+2026-12-17 11:12:06  REJECTED  V026: visit_date is not a real date in the format YYYY-MM-DD
+2026-12-17 11:12:07  REJECTED  V027: rep_id must be a whole number of 100 or higher
+2026-12-17 11:12:09  SKIPPED   V003: duplicate visit_id
+2026-12-17 11:12:12  REJECTED  V029: note_text must be between 20 and 1500 characters
+2026-12-17 11:12:14  REJECTED  V030: hcp_role must be one of: physician, nurse, lab manager, pharmacist
+2026-12-17 11:12:19  SENT      V003: note id 561998725346, complaint flag False
+2026-12-17 11:12:22  SENT      V004: note id 561955751154, complaint flag True
+2026-12-17 11:12:24  SENT      V005: note id 561987786982, complaint flag False
+2026-12-17 11:12:26  SENT      V006: note id 562022999257, complaint flag False
+2026-12-17 11:12:28  SENT      V007: note id 561946048733, complaint flag False
+2026-12-17 11:12:30  SENT      V008: note id 561984258254, complaint flag False
+2026-12-17 11:12:32  SENT      V009: note id 562061388993, complaint flag True
+2026-12-17 11:12:35  SENT      V010: note id 561946049723, complaint flag False
+2026-12-17 11:12:37  SENT      V011: note id 561959266507, complaint flag False
+2026-12-17 11:12:39  SENT      V012: note id 562023001330, complaint flag False
+2026-12-17 11:12:41  SENT      V013: note id 562008716513, complaint flag True
+2026-12-17 11:12:44  SENT      V014: note id 562059622631, complaint flag False
+2026-12-17 11:12:46  SENT      V015: note id 561949459685, complaint flag False
+2026-12-17 11:12:48  SENT      V016: note id 561942450365, complaint flag False
+2026-12-17 11:12:50  SENT      V017: note id 562014178506, complaint flag True
+2026-12-17 11:12:53  SENT      V018: note id 562055842004, complaint flag False
+2026-12-17 11:12:56  SENT      V019: note id 562002271466, complaint flag False
+2026-12-17 11:12:58  SENT      V020: note id 562066616556, complaint flag False
+2026-12-17 11:13:02  Done. Sent 18, failed 0, rejected or skipped at input 8.
+2026-12-17 11:13:02  === Run finished ===

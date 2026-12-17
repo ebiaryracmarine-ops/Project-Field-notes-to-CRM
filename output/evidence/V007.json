@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V007",
+    "visit_date": "2026-11-05",
+    "rep_id": 105,
+    "hcp_role": "lab manager",
+    "note_text": "Lab manager is happy with the last delivery and wants to double the monthly order. Asked for a delivery date before the holidays."
+  },
+  "model_answer": {
+    "topic": "Order Increase Request",
+    "sentiment": "positive",
+    "objection": null,
+    "next_step": "Provide a delivery date before the holidays.",
+    "complaint_flag": false,
+    "summary": "Lab manager is pleased with the last delivery and wants to double the order."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-05T09:00:00Z",
+      "hs_note_body": "Visit V007 | 2026-11-05 | lab manager | rep 105\nTopic: Order Increase Request\nSentiment: positive\nObjection: none\nNext step: Provide a delivery date before the holidays.\nSummary: Lab manager is pleased with the last delivery and wants to double the order.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561946048733",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V007",
+  "time": "2026-12-17 11:12:28"
+}

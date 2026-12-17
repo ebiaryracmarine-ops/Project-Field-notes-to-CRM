@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V015",
+    "visit_date": "2026-11-11",
+    "rep_id": 104,
+    "hcp_role": "nurse",
+    "note_text": "Nurse asked where to store cartridges because the practice has no fridge. Told her room temperature is fine as per the leaflet. Will email the leaflet."
+  },
+  "model_answer": {
+    "topic": "Storage of cartridges",
+    "sentiment": "neutral",
+    "objection": null,
+    "next_step": "Will email the leaflet.",
+    "complaint_flag": false,
+    "summary": "Nurse inquired about cartridge storage due to lack of fridge; advised room temperature is acceptable."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-11T09:00:00Z",
+      "hs_note_body": "Visit V015 | 2026-11-11 | nurse | rep 104\nTopic: Storage of cartridges\nSentiment: neutral\nObjection: none\nNext step: Will email the leaflet.\nSummary: Nurse inquired about cartridge storage due to lack of fridge; advised room temperature is acceptable.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "561949459685",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V015",
+  "time": "2026-12-17 11:12:46"
+}

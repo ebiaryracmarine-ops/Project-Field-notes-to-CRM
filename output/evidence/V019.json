@@ -1,0 +1,35 @@
+{
+  "input": {
+    "visit_id": "V019",
+    "visit_date": "2026-11-13",
+    "rep_id": 101,
+    "hcp_role": "physician",
+    "note_text": "Good conversation. Physician sees value for older patients with breathing problems. Asked about the cost covered by insurance."
+  },
+  "model_answer": {
+    "topic": "Value for older patients with breathing problems",
+    "sentiment": "positive",
+    "objection": "Asked about the cost covered by insurance",
+    "next_step": "No next step mentioned",
+    "complaint_flag": false,
+    "summary": "Physician sees value for older patients with breathing problems and inquired about insurance coverage."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-13T09:00:00Z",
+      "hs_note_body": "Visit V019 | 2026-11-13 | physician | rep 101\nTopic: Value for older patients with breathing problems\nSentiment: positive\nObjection: Asked about the cost covered by insurance\nNext step: No next step mentioned\nSummary: Physician sees value for older patients with breathing problems and inquired about insurance coverage.\nComplaint flag: no"
+    }
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562002271466",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V019",
+  "time": "2026-12-17 11:12:56"
+}
