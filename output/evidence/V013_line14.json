@@ -1,0 +1,8 @@
+{
+  "outcome": "skipped",
+  "stage": "input",
+  "csv_line": 14,
+  "reason": "duplicate visit_id",
+  "visit_id": "V013_line14",
+  "time": "2026-12-18 08:53:03"
+}

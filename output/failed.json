@@ -12,6 +12,114 @@
     "reason": "duplicate visit_id"
   },
   {
+    "visit_id": "V003",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V004",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V005",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V006",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V007",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V008",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V009",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V010",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V011",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V012",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V013",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V014",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V015",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V016",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V017",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V018",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V019",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
+    "visit_id": "V020",
+    "stage": "input",
+    "status": "skipped",
+    "reason": "duplicate visit_id"
+  },
+  {
     "visit_id": "V025",
     "stage": "input",
     "status": "rejected",

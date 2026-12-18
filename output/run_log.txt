@@ -38,3 +38,33 @@
 2026-12-17 11:12:58  SENT      V020: note id 562066616556, complaint flag False
 2026-12-17 11:13:02  Done. Sent 18, failed 0, rejected or skipped at input 8.
 2026-12-17 11:13:02  === Run finished ===
+2026-12-18 08:52:59  === Run started ===
+2026-12-18 08:53:01  SKIPPED   V001: duplicate visit_id
+2026-12-18 08:53:02  SKIPPED   V002: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V003: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V004: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V005: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V006: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V007: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V008: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V009: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V010: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V011: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V012: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V013: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V014: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V015: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V016: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V017: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V018: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V019: duplicate visit_id
+2026-12-18 08:53:03  SKIPPED   V020: duplicate visit_id
+2026-12-18 08:53:03  REJECTED  V025: missing field: note_text
+2026-12-18 08:53:06  REJECTED  V026: visit_date is not a real date in the format YYYY-MM-DD
+2026-12-18 08:53:08  REJECTED  V027: rep_id must be a whole number of 100 or higher
+2026-12-18 08:53:09  SKIPPED   V003: duplicate visit_id
+2026-12-18 08:53:10  REJECTED  V029: note_text must be between 20 and 1500 characters
+2026-12-18 08:53:12  REJECTED  V030: hcp_role must be one of: physician, nurse, lab manager, pharmacist
+2026-12-18 08:53:16  SENT      V021: note id 562305991929, complaint flag True
+2026-12-18 08:53:18  Done. Sent 1, failed 0, rejected or skipped at input 26.
+2026-12-18 08:53:18  === Run finished ===
