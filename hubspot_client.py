@@ -25,8 +25,17 @@ def read_token(env_path=None):
                     return token
     raise RuntimeError("HUBSPOT_TOKEN is missing or empty in .env")
 
+def read_contact_id(env_path=None):
+    """Reads the optional HUBSPOT_CONTACT_ID from the .env file."""
+    env_path = env_path or os.path.join(BASE_DIR, ".env")
+    with open(env_path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line.startswith("HUBSPOT_CONTACT_ID="):
+                return line.split("=", 1)[1].strip() or None
+    return None
 
-def build_payload(row, ai):
+def build_payload(row, ai, contact_id=None):
     """Contract 3. Builds the HubSpot note from a checked row and a checked model reply."""
     objection = ai["objection"] or "none"
     flag = "YES - needs human review" if ai["complaint_flag"] else "no"
@@ -45,6 +54,13 @@ def build_payload(row, ai):
             "hs_note_body": body,
         }
     }
+    if contact_id:
+        payload["associations"] = [
+            {
+                "to": {"id": contact_id},
+                "types": [{"associationCategory": "HUBSPOT_DEFINED", "associationTypeId": 202}],
+            }
+        ]
     check_payload(payload, row["visit_id"])
     return payload
 

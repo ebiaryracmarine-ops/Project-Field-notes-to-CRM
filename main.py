@@ -8,7 +8,7 @@ import json
 import os
 
 from contracts import ContractError
-from hubspot_client import build_payload, find_note, read_token, send_note
+from hubspot_client import build_payload, find_note, read_contact_id, read_token, send_note
 from input_loader import PROCESSED_PATH, load_processed_ids, load_rows
 from llm_step import LLMError, analyse_note
 from records import log, save_evidence, save_failed
@@ -36,6 +36,7 @@ def main():
                                       "csv_line": p["line"], "reason": p["reason"]})
 
     token = read_token()
+    contact_id = read_contact_id()
     sent = failed = 0
 
     for row in valid:
@@ -45,7 +46,7 @@ def main():
 
         try:
             ai, attempts = analyse_note(row)
-            payload = build_payload(row, ai)
+            payload = build_payload(row, ai, contact_id=contact_id)
         except (LLMError, ContractError) as error:
             log(f"FAILED    {visit_id}: {error}")
             failed += 1

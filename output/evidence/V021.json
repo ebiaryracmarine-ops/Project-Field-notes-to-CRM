@@ -1,0 +1,48 @@
+{
+  "input": {
+    "visit_id": "V021",
+    "visit_date": "2026-11-16",
+    "rep_id": 105,
+    "hcp_role": "nurse",
+    "note_text": "The analyzer screen froze twice during the morning and had to be restarted. The nurse lost about ten minutes each time. She asked if there is a software update."
+  },
+  "model_answer": {
+    "topic": "Analyzer performance issues",
+    "sentiment": "negative",
+    "objection": "The analyzer screen froze twice and caused delays.",
+    "next_step": "Discuss potential software updates to resolve the freezing issue.",
+    "complaint_flag": true,
+    "summary": "The analyzer screen froze twice, causing delays for the nurse."
+  },
+  "model_attempts": 1,
+  "hubspot_payload": {
+    "properties": {
+      "hs_timestamp": "2026-11-16T09:00:00Z",
+      "hs_note_body": "Visit V021 | 2026-11-16 | nurse | rep 105\nTopic: Analyzer performance issues\nSentiment: negative\nObjection: The analyzer screen froze twice and caused delays.\nNext step: Discuss potential software updates to resolve the freezing issue.\nSummary: The analyzer screen froze twice, causing delays for the nurse.\nComplaint flag: YES - needs human review"
+    },
+    "associations": [
+      {
+        "to": {
+          "id": "956589272265"
+        },
+        "types": [
+          {
+            "associationCategory": "HUBSPOT_DEFINED",
+            "associationTypeId": 202
+          }
+        ]
+      }
+    ]
+  },
+  "hubspot_result": {
+    "ok": true,
+    "status": 201,
+    "note_id": "562305991929",
+    "attempts": 1,
+    "error": null,
+    "recovered": false
+  },
+  "outcome": "sent",
+  "visit_id": "V021",
+  "time": "2026-12-18 08:53:16"
+}
